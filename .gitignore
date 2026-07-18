@@ -1,0 +1,8 @@
+# Ignorar binarios ejecutables de Go compilados en Windows
+*.exe
+
+# Ignorar carpetas temporales
+/tmp/
+
+# Ignorar certificados de seguridad locales
+/tls/
