@@ -1,0 +1,22 @@
+{{define "title"}}Subir Archivo{{end}}
+
+{{define "main"}}
+    <h2>Sube un archivo para compartir con tu móvil</h2>
+    <!-- Indicamos enctype='multipart/form-data' porque vamos a subir archivos -->
+    <form action="/file/upload" method="POST" enctype="multipart/form-data">
+        <div>
+            <label>Selecciona archivo:</label>
+            <input type="file" name="myFile">
+        </div>
+        <div>
+            <label>Expiración:</label>
+            <select name="expires">
+                <option value="1">1 Descarga</option>
+                <option value="10">10 Minutos</option>
+            </select>
+        </div>
+        <div>
+            <input type="submit" value="Generar QR y Enlace">
+        </div>
+    </form>
+{{end}}

@@ -1,0 +1,28 @@
+{{define "base"}}
+<!doctype html>
+<html lang='en'>
+<head>
+    <meta charset='utf-8'>
+    <title>{{template "title" .}} - GophShred</title>
+    <!-- Importamos la fuente Ubuntu Mono oficial (Página 63) -->
+    <link rel='stylesheet' href='https://fonts.googleapis.com/css?family=Ubuntu+Mono:400,700'>
+    <!-- Enlazamos el archivo CSS estático (Página 63) -->
+    <link rel='stylesheet' href='/static/css/main.css'>
+</head>
+<body>
+    <header>
+        <h1><a href='/'>GophShred</a></h1>
+    </header>
+    <!-- Invocamos el menú de navegación (Página 56) -->
+    {{template "nav" .}}
+    <main>
+        <!-- Invocamos la sección principal de la página (Página 53) -->
+        {{template "main" .}}
+    </main>
+    <footer>Powered by Go</footer>
+    
+    <!-- Cargamos el script JS al final de la página (Página 63) -->
+    <script src='/static/js/main.js' type='text/javascript'></script>
+</body>
+</html>
+{{end}}
