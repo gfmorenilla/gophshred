@@ -1,0 +1,22 @@
+{{define "title"}}Download: #{{.FileName}}{{end}}
+
+{{define "main"}}
+<div class='file'>
+    <div class='metadata'>
+        <strong>{{.FileName}}</strong>
+        <span>#{{.Token}}</span>
+    </div>
+{{if .Autodestroy}}
+    <p class='warning'>🔥 Este archivo se autodestruirá tras la primera descarga.</p>
+{{end}}
+
+    <div class='metadata'>
+        <time>Created: {{.Created}}</time>
+        <time>Expires: {{.Expires}}</time>
+    </div>
+
+    <div class='download-action'>
+        <a href='/static/archivo_prueba.txt' download='{{.FileName}}' class='btn'>Descargar {{.FileName}}</a>
+    </div>
+</div>
+{{end}}
